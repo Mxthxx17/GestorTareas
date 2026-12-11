@@ -1,6 +1,7 @@
 ﻿var tareas = new List<(string Nombre, int Prioridad)>
 {
     ("Estudiar Git a fondo", 1),
+    ("Repasar Git", 1),
     ("Hacer el deber", 2)
 };
 
